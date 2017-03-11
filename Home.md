@@ -13,6 +13,8 @@ http://superuser.com/questions/548433/how-do-i-prevent-virt-manager-from-asking-
 
 `yum -y groups install "GNOME Desktop" `
 
-`yum -y install epel-release`
+`yum -y install epel-release git docker`
 
 `systemctl set-default graphical.target`
+
+`systemctl enable docker`
