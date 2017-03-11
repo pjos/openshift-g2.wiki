@@ -10,6 +10,9 @@ http://superuser.com/questions/548433/how-do-i-prevent-virt-manager-from-asking-
 # Install
 
 `yum -y update`
+
 `yum -y groups install "GNOME Desktop" `
+
 `yum -y install epel-release`
+
 `systemctl set-default graphical.target`
