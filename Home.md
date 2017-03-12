@@ -20,6 +20,8 @@ systemctl set-default graphical.target
 systemctl enable docker
 ```
 
+# Start local Openshift cluster using minishift
+`minishift start --cpus 2 --memory 8192 --openshift-version=v1.5.0-rc.0`
 
 # Customize your bash 
 ### Command history search
