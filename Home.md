@@ -7,6 +7,9 @@ docker-machine-kvm-driver: https://github.com/docker/machine/releases
 
 http://superuser.com/questions/548433/how-do-i-prevent-virt-manager-from-asking-for-the-root-password
 
+# CentOS OpenShift/origin
+https://github.com/openshift/origin/releases
+
 # Install
 
 `yum -y update`
