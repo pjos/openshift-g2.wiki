@@ -12,16 +12,13 @@ https://github.com/openshift/origin/releases
 
 # Install
 
-`yum -y update`
-
-`yum -y groups install "GNOME Desktop" `
-
-`yum -y install epel-release git docker`
-
-`systemctl set-default graphical.target`
-
-`systemctl enable docker`
-
+```shell
+yum -y update
+yum -y groups install "GNOME Desktop"
+yum -y install epel-release git docker
+systemctl set-default graphical.target
+systemctl enable docker
+```
 
 
 # Nice to have config
