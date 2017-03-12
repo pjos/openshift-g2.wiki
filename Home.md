@@ -21,9 +21,9 @@ systemctl enable docker
 ```
 
 
-# Nice to have config
+# Customize your bash 
+### Command history search
 add to ~/:bashrc
-
 ```shell
 bind '"\e[A": history-search-backward'
 bind '"\e[B": history-search-forward'
