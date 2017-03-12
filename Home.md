@@ -21,3 +21,10 @@ https://github.com/openshift/origin/releases
 `systemctl set-default graphical.target`
 
 `systemctl enable docker`
+
+
+
+# Nice to have config
+add to ~/:bashrc
+bind '"\e[A": history-search-backward'
+bind '"\e[B": history-search-forward'
