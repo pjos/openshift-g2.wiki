@@ -26,5 +26,6 @@ https://github.com/openshift/origin/releases
 
 # Nice to have config
 add to ~/:bashrc
-bind '"\e[A": history-search-backward'
-bind '"\e[B": history-search-forward'
+`bind '"\e[A": history-search-backward'`
+
+`bind '"\e[B": history-search-forward'`
