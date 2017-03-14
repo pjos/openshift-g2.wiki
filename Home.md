@@ -35,3 +35,8 @@ bind '"\e[B": history-search-forward'
 https://github.com/sadhal/mean-contactlist/blob/rabbitmq/dockerbuild.sh 
 
 https://github.com/sadhal/contacts-akka-http/blob/master/build.sbt 
+
+# Issues to follow up
+### minishif, exposing internal registry
+https://github.com/minishift/minishift/issues/254
+
