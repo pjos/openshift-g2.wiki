@@ -30,3 +30,8 @@ add to ~/:bashrc
 bind '"\e[A": history-search-backward'
 bind '"\e[B": history-search-forward'
 ```
+
+#Use-Case
+https://github.com/sadhal/mean-contactlist/blob/rabbitmq/dockerbuild.sh 
+
+https://github.com/sadhal/contacts-akka-http/blob/master/build.sbt 
