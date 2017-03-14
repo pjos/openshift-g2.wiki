@@ -37,6 +37,7 @@ https://github.com/sadhal/mean-contactlist/blob/rabbitmq/dockerbuild.sh
 https://github.com/sadhal/contacts-akka-http/blob/master/build.sbt 
 
 # Issues to follow up
-### minishif, exposing internal registry
+### minishift, exposing internal registry
 https://github.com/minishift/minishift/issues/254
+https://blog.openshift.com/remotely-push-pull-container-images-openshift/
 
