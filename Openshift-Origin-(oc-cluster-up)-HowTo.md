@@ -6,7 +6,7 @@ Applications -> Terminal
  
 ###Byt initiala lösen med
 ```shell:
-$ passwd`
+$ passwd
 ```
  
 ###Starta lokalt cluster
