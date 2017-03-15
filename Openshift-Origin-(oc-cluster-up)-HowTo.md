@@ -5,10 +5,11 @@
 Applications -> Terminal
  
 ###Byt initiala lösen med
-`$ passwd`
+```shell:
+$ passwd`
+```
  
 ###Starta lokalt cluster
-
 ```shell:
 sudo oc cluster up
 ...
