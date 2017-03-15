@@ -26,6 +26,7 @@ sudo iptables --flush
 ```shell:
 sudo oc cluster up
 ```
+# VIKTIGT: libvirt virtualisering är avstängd per default så den inte stör lokala OpenShift clustret.
 
 ### Mer om Openshift Origin 
 https://github.com/openshift/origin
