@@ -1,15 +1,15 @@
 # OpenShift på CentOS
 
-###Öppna GNOME Terminalen
+### Öppna GNOME Terminalen
 
 Applications -> Terminal
  
-###Byt initiala lösen med
+### Byt initiala lösen med
 ```shell:
 $ passwd
 ```
  
-###Starta lokalt cluster
+### Starta lokalt cluster
 ```shell:
 sudo oc cluster up
 ...
@@ -22,7 +22,7 @@ sudo oc cluster up
 ...
 sudo iptables --flush
 ```
-###Stoppa lokalt cluster
+### Stoppa lokalt cluster
 ```shell:
 sudo oc cluster up
 ```
