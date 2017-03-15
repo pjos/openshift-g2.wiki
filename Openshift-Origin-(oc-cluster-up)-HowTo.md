@@ -1,6 +1,7 @@
 # OpenShift på CentOS
 
 ###Öppna GNOME Terminalen
+
 Applications -> Terminal
  
 ###Byt initiala lösen med
