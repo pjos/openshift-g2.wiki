@@ -1,0 +1,30 @@
+# OpenShift på CentOS
+
+###Öppna GNOME Terminalen
+Applications -> Terminal
+ 
+###Byt initiala lösen med
+`$ passwd`
+ 
+###Starta lokalt cluster
+
+```shell:
+sudo oc cluster up
+...
+   You are logged in as:
+       User:     developer
+       Password: developer
+
+   To login as administrator:
+       oc login -u system:admin
+...
+sudo iptables --flush
+```
+###Stoppa lokalt cluster
+```shell:
+sudo oc cluster up
+```
+
+### Mer om Openshift Origin 
+https://github.com/openshift/origin
+ 
