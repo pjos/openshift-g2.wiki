@@ -1,4 +1,4 @@
-# OpenShift på CentOS
+## Internetuppkoppling är en förutsättning, CenOS datorer kan inte kopplas till vårt LAN
 
 ### Öppna GNOME Terminalen
 
