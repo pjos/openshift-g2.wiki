@@ -21,4 +21,5 @@ add to ~/:bashrc
 bind '"\e[A": history-search-backward'
 bind '"\e[B": history-search-forward'
 ```
-
+### Disable suspend on lid close
+Applications => Utilities => Tweak Tool => Shell => Don't suspend on lid close => ON
