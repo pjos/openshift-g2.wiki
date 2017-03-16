@@ -33,6 +33,10 @@ Self-signed server certifikat kan ställa till med förvirring efter ett antal u
 ## VIKTIGT: libvirt virtualisering är avstängd
 Per default är libvirt avstängd så den inte stör lokala OpenShift clustret. livbirtd spinner up dnsmasq för DHCP funkis för sina VM'ar.  dnsmasq och Openshift kommer inte överens på en och samma host. Vill man ändå labba `systemctl start libvirtd` eller permanent slå på uppstart vid systemstart `systemctl enable libvirtd`
 
+
+### hands-on
+https://github.com/sadhal/gradle-spingboot-seed/blob/pipelines/Demo.md
+
 ### Mer om Openshift Origin 
 https://github.com/openshift/origin
  
