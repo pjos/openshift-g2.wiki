@@ -1,4 +1,4 @@
-# CENTOS minishift
+# CENTOS minishift (använd inte minishift, det finns en del buggar som måste fixas)
 Minishift: https://github.com/minishift/minishift/releases
 
 docker-machine: https://docs.docker.com/machine/install-machine
