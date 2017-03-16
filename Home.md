@@ -1,1 +1,1 @@
-#"Bootsrap och update CentOS 7 för G2
+#Bootsrap och update CentOS 7 för G2
