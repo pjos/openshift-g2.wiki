@@ -35,7 +35,7 @@ Self-signed server certifikat kan ställa till med förvirring efter ett antal u
 ### libvirt virtualisering är avstängd
 Per default är libvirt avstängd så den inte stör lokala OpenShift clustret. livbirtd spinner up dnsmasq för DHCP funkis för sina VM'ar.  dnsmasq och Openshift kommer inte överens på en och samma host. Vill man ändå labba `systemctl start libvirtd` eller permanent slå på uppstart vid systemstart `systemctl enable libvirtd`
 
-### Varför sudo för docker och `oc cluster up`
+### Varför måste jag använda `sudo` för `docker` och `oc cluster up`
 http://www.projectatomic.io/blog/2015/08/why-we-dont-let-non-root-users-run-docker-in-centos-fedora-or-rhel/
 
 # Övrigt
