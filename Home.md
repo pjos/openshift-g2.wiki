@@ -1,1 +1,24 @@
-#Bootsrap och update CentOS 7 för G2
+# Bootsrap och update av G2 dev CentOS 7 miljö
+
+# Initial installation
+
+```shell
+sudo yum -y install git
+cd ~
+git clone https://github.com/pjos/openshift-g2.git
+sudo openshift-g2/bin/bootstrap-oc-env
+```
+
+# Uppdatera G2 dev miljö
+```shell
+cd  ~/openshift-g2 && git pull
+sudo bin/bootstrap-oc-env
+```
+# Tips & Trics
+### Command history search
+add to ~/:bashrc
+```shell
+bind '"\e[A": history-search-backward'
+bind '"\e[B": history-search-forward'
+```
+
