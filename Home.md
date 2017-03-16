@@ -1,1 +1,1 @@
-Welcome to the openshift-g2 wiki!
+#"Bootsrap och update CentOS 7 för G2
