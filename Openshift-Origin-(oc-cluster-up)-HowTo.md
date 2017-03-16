@@ -26,7 +26,7 @@ sudo iptables --flush
 ```shell:
 sudo oc cluster up
 ```
-## VIKTIGT: self signed server certifikat i firefox.
+## VIKTIGT: self-signed server certifikat i firefox.
 Self-signed server certifikat kan ställa till med förvirring efter ett antal upprepade uppstarter av Openshift. En upprensning kan behövas. 
 `Preferences -> Advanced -> Certificates -> View Certificates -> Servers`
 
