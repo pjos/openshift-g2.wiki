@@ -23,7 +23,11 @@ sudo iptables --flush
 ### Stoppa lokalt cluster
 ```shell:
 sudo oc cluster up
+oc login [cluster IP]
+oc cluster status
 ```
+Notera att `sudo` krävs endast för operationer som kräver interaktion med den lokala docker instansen. Fedora/CenOS/RedHat har valt just den mekanismen. 
+
 ## VIKTIGT: 
 ### Internet
 WiFi internetuppkoppling är en förutsättning, improvisera.
