@@ -26,7 +26,12 @@ sudo iptables --flush
 ```shell:
 sudo oc cluster up
 ```
-## VIKTIGT: libvirt virtualisering är avstängd per default så den inte stör lokala OpenShift clustret.
+## VIKTIGT: libvirt virtualisering är avstängd
+Per default är libvirt avstängd så den inte stör lokala OpenShift clustret. livbirtd spinner up dnsmasq för DHCP funkis för sina VM'ar.  dnsmasq och Openshift kommer inte överens på en och samma host. Vill man ändå labba 
+`systemctl start libvirtd`
+permanent slå på 
+`systemctl enable libvirtd`
+
 ## VIKTIGT: tillfälliga server cert i firefox kan skapa anslutningsproblem (mer info behövs här)
 
 ### Mer om Openshift Origin 
