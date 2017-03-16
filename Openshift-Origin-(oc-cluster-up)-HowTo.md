@@ -26,7 +26,7 @@ sudo oc cluster up
 ```
 ## VIKTIGT: 
 ### Internet
-Internetuppkoppling är en förutsättning
+WiFi internetuppkoppling är en förutsättning, improvisera.
 
 ### self-signed server certifikat i firefox.
 Self-signed server certifikat kan ställa till med förvirring efter ett antal upprepade uppstarter av Openshift. En upprensning kan behövas. 
@@ -38,6 +38,7 @@ Per default är libvirt avstängd så den inte stör lokala OpenShift clustret. 
 ### Varför sudo för docker och `oc cluster up`
 http://www.projectatomic.io/blog/2015/08/why-we-dont-let-non-root-users-run-docker-in-centos-fedora-or-rhel/
 
+# Övrigt
 ### hands-on
 https://github.com/sadhal/gradle-spingboot-seed/blob/pipelines/Demo.md
 
