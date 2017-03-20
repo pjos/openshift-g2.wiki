@@ -23,3 +23,6 @@ bind '"\e[B": history-search-forward'
 ```
 ### Disable suspend on lid close
 Applications => Utilities => Tweak Tool => Shell => Don't suspend on lid close => ON
+
+### Troubleshooting
+https://github.com/openshift/origin/blob/master/docs/debugging-openshift.md
