@@ -30,8 +30,7 @@ Notera att `sudo` krävs endast för operationer som kräver interaktion med den
 
 ### Logga in som system:admin
 ```shell:
-sudo docker exec -it origin bash
-oc login -u system:admin
+sudo oc login -u system:admin
 ```
 
 ## VIKTIGT: 
