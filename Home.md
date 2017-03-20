@@ -26,3 +26,6 @@ Applications => Utilities => Tweak Tool => Shell => Don't suspend on lid close =
 
 ### Troubleshooting
 https://github.com/openshift/origin/blob/master/docs/debugging-openshift.md
+
+### OpenShift Hands-On
+http://slides.com/sadmirhalilovic/openshift-hands-on#/5
