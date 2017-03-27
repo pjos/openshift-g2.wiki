@@ -16,7 +16,7 @@ sudo bin/bootstrap-oc-env
 ```
 # Tips & Trics
 ### Command history search
-add to ~/:bashrc
+add to ~/.bashrc
 ```shell
 bind '"\e[A": history-search-backward'
 bind '"\e[B": history-search-forward'
