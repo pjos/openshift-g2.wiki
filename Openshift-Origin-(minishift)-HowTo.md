@@ -42,4 +42,4 @@ https://github.com/minishift/minishift/issues/254
 https://blog.openshift.com/remotely-push-pull-container-images-openshift/
 
 https://serverfault.com/questions/743256/activate-intel-vt-d-in-the-kernel-on-centos7
-
+virt-host-validate
