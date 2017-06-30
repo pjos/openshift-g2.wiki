@@ -41,3 +41,5 @@ https://github.com/sadhal/contacts-akka-http/blob/master/build.sbt
 https://github.com/minishift/minishift/issues/254
 https://blog.openshift.com/remotely-push-pull-container-images-openshift/
 
+https://serverfault.com/questions/743256/activate-intel-vt-d-in-the-kernel-on-centos7
+
