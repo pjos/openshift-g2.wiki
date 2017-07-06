@@ -46,4 +46,5 @@ https://serverfault.com/questions/743256/activate-intel-vt-d-in-the-kernel-on-ce
 virt-host-validate
 
 Some troubles with NET network Switch on Hyper-V
+
 https://github.com/minishift/minishift/issues/418
