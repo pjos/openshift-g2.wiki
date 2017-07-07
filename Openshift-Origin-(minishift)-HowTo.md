@@ -48,3 +48,5 @@ virt-host-validate
 Some troubles with NET network Switch on Hyper-V
 
 https://github.com/minishift/minishift/issues/418
+
+https://github.com/minishift/minishift/issues/920
